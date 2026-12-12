@@ -1,6 +1,8 @@
 #! /bin/bash
 
-pattern=/home/atom/Downloads/*torrent
+. ~/.config/user-dirs.dirs
+
+pattern="/home/atom/downloads/*torrent"
 
 function my_logger {
   echo $1 | tee >(logger -t "torrents-to-sb");

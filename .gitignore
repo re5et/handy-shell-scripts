@@ -1,0 +1,17 @@
+# Never commit: this repo is PUBLIC.
+# Hold literal credentials / session cookies -- keep local only.
+aider-backup
+covid-check.sh
+
+# Third-party binaries (reinstall from upstream / package manager).
+asdf
+blink1-tool
+teensy
+
+# Deployed here by ~/code/deskflow-setup/server/install.sh, which owns them.
+run-deskflow
+return-home.sh
+deskflow-modifier-watchdog
+
+# Editor backups.
+*~

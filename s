@@ -7,7 +7,7 @@ case $1 in
         ;;
     "b")
         name="backup"
-        command="cd ~/code/arcana-backup && while sleep 1; do npm run upload; done"
+        command="cd ~/backup-restore && while sleep 1; do npm run upload; done"
         ;;
 esac
 

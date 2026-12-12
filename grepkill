@@ -4,7 +4,7 @@ case "$1" in
     '' | -h | --help)
         NOARGS=1 ;;
     -y)
-        YES=1 ;;
+        YES=1 FIND=$2;;
     -d)
         DRY=1; FIND=$2 ;;
     *)
