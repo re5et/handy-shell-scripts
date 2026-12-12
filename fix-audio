@@ -1,0 +1,4 @@
+#! /bin/bash
+systemctl --user restart pulseaudio
+sleep 3
+grepkill -y pulseaudio

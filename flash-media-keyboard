@@ -1,0 +1,6 @@
+#!/bin/bash
+
+~/.local/bin/qmk compile -kb bigKNOBv2 -km default
+sudo dfu-programmer atmega32u4 erase
+sudo dfu-programmer atmega32u4 flash /home/atom/qmk_firmware/bigKNOBv2_default.hex
+sudo dfu-programmer atmega32u4 start

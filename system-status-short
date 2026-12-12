@@ -1,0 +1,9 @@
+#! /bin/bash
+
+uptime
+echo 'free ----------------'
+free -m | head -2 | tail -n1
+echo 'mem -----------------'
+ps aux --sort -rss | head -3 | tail -n2
+echo 'cpu -----------------'
+ps aux --sort -%cpu | head -3 | tail -n2

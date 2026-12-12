@@ -1,0 +1,8 @@
+#! /bin/bash
+
+MONITOR_CONNECTED=$(xrandr | grep "HDMI-1 connected")
+if [ -n "$MONITOR_CONNECTED" ]; then
+  exit 0
+else
+  exit 1
+fi

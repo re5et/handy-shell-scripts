@@ -1,0 +1,11 @@
+#!/bin/bash
+
+size=${SIZE:-512}
+fps=${FPS:-20}
+delay=$((100 / "$fps"))
+
+echo "size: $size"
+echo "fps: $fps"
+echo "delay: $delay"
+
+ffmpeg -i "$1" -r "$fps" -vf scale="$size:-1" -ss "$2" -to "$3" -f image2pipe -vcodec ppm - | convert -deconstruct -layers Optimize -delay "$delay" -fuzz 1% -loop 0 - "$4"

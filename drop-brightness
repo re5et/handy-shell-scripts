@@ -1,0 +1,5 @@
+#!/bin/bash
+
+current_brightness=$(cat /sys/class/backlight/intel_backlight/brightness)
+
+echo $(echo "$current_brightness * 0.75 / 1" | bc) | sudo tee /sys/class/backlight/intel_backlight/brightness

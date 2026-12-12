@@ -1,0 +1,3 @@
+#! /bin/bash
+
+ssh arcana "/home/atom/bin/toggle-media-center-sound"

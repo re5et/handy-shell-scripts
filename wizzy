@@ -1,0 +1,4 @@
+#!/bin/bash
+
+cd /home/atom/code/wizzy
+yarn run forever -w index.js
