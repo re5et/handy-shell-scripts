@@ -1,0 +1,2 @@
+#! /bin/bash
+ssh -nqxT work "startx -- vt7 < /dev/null > /tmp/start-work-x.log 2>&1"

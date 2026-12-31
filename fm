@@ -1,5 +1,7 @@
 #! env bash
 
+root=${ROOT:-"/"}
+
 while getopts "p:" opt; do
     case "$opt" in
         p)
@@ -14,7 +16,7 @@ function strjoin () (IFS="|"; echo "$*"; shift;);
 highlight=$(strjoin $*)
 highlight="($highlight)"
 
-movies=$(find /movies1/ /movies2/ /other/downloads/ -maxdepth 1)
+movies=$(cd $root && find ./movies1/ ./movies2 ./other/downloads/ -maxdepth 1)
 
 output="$movies"
 

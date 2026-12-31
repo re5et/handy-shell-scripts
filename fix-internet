@@ -1,0 +1,6 @@
+#! env zsh
+
+sudo service network-manager restart
+sleep 1
+nmcli con up id 'cherrywood manor'
+sudo systemctl restart flipboard-vpn.service

@@ -1,0 +1,9 @@
+#! /bin/bash
+
+# KODI_USER / KODI_PASSWORD / KODI_PORT, and MEDIA_CENTER_HOST (falls back to
+# KODI_HOST) come from ~/.local_exports -- nothing machine-specific lives here.
+. ~/.local_exports
+
+output=$(curl -s -X POST -H "content-type:application/json" "http://${KODI_USER}:${KODI_PASSWORD}@${MEDIA_CENTER_HOST:-$KODI_HOST}:${KODI_PORT}/jsonrpc" -d '{"jsonrpc": "2.0", "method": "Player.PlayPause", "params": { "playerid": 1 }, "id": 1}')
+
+[[ "$output" =~ '"speed":0' ]] && echo 'kodi pause' || echo 'kodi play'

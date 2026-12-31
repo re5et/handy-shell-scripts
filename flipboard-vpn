@@ -1,0 +1,3 @@
+#! /bin/bash
+
+openvpn --script-security 2 --config ~/vpn/flipboard-all-traffic.ovpn
