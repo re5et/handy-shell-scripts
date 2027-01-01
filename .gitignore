@@ -11,6 +11,7 @@ teensy
 # Deployed here by ~/code/deskflow-setup/server/install.sh, which owns them.
 run-deskflow
 return-home.sh
+input-idle-watch
 deskflow-modifier-watchdog
 
 # Editor backups.
